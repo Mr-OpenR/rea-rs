@@ -1,0 +1,15 @@
+[package]
+name = "rea-rs"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Dependency-free Rust reader for PE, ELF and Mach-O import tables, with JSON evidence output"
+readme = "README.md"
+repository = "https://github.com/Mr-OpenR/rea-rs"
+keywords = ["reverse-engineering", "binary-analysis", "pe", "elf", "mach-o"]
+categories = ["command-line-utilities", "parser-implementations"]
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
